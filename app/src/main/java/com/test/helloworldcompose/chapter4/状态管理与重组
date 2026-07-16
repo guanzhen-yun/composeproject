@@ -1,0 +1,57 @@
+Stateless 参数是变化的唯一来源，参数不变，UI就不会变化，参数没有变化就不会参与调用方的重组
+Jadx 反编译
+创建State可以使用直接赋值、解构、代理三种方式
+val counter : MultableState<Int> = multableStateOf(0)  直接赋值
+val (counter, setCounter) = multableStateOf(0) 解构
+val counter by multableStateOf(0) 代理
+
+remember 缓存状态
+
+状态的持久化与恢复 rememberSaveable  实际上是通过Bundle的形式保存
+
+ViewModel管理状态 ViewModelStore
+
+LiveData Flow RxJava 转换成 State
+LiveData.observeAsState androidx.compose.runtime:runtime-livedata:$composeVersion
+Flow.collectAsState androidx.compose.runtime:runtime-rxjava2:$composeVersion
+Observable.subscribeAsState androidx.compose.runtime:runtime-rxjava3:$composeVersion
+
+重组与自动刷新
+Composable会以任意顺序执行
+Composable会并发执行
+Composable会反复执行
+Composable的执行是乐观的
+Compose框架要求Composable作为一个无副作用的纯函数进行。
+
+经过Compose编译器处理后的Composable代码在对State进行读取的同时，能够自动建立关联，在运行过程中当State变化时，
+Compose会找到关联的代码块标记为Invalid。在下一渲染到来之前，Compose会触发重组并执行invalid代码块，Invalid代码块
+即下一次重组的范围。能够被标记为Invalid的代码必须是非inline且无返回值的Composable函数或lambda
+
+SlotLable LayoutNode
+
+优化重组的性能
+Composable的位置索引  通过key增加索引信息 活用@Stable或@Immutable
+Immutable修饰的类型应该是完全的不可变类型 Stable修饰的类型中可以存在可变类型的属性,但只要属性的变化是可以观察的，仍然被视作稳定的。
+
+生命周期与副作用
+视图树Composition
+onActive添加到视图树  onUpdate重组  onDispose 从视图树移除
+
+Composable在执行过程中影响外界的操作：Toast、保存本地文件、访问远程或本地数据库
+副作用API
+DisposableEffect
+SideEffect
+
+异步处理副作用API
+LaunchedEffect  rememberCoroutineScope
+DisposableEffect配合rememberCoroutineScope 可以实现LaunchedEffect同样的效果
+
+rememberUpdatedState   snapeshotFlow
+
+状态创建的副作用API
+produceState   derivedStateOf
+
+副作用API的观察参数
+当一个状态的变化需要造成副作用终止时，才将其添加为观察参数key，否则应该将其使用rememberUpdatedState包装后，在副作用中使用，以避免打断执行中的副作用
+
+

@@ -1,0 +1,17 @@
+动画分类：
+ 高级别：AnimatedVisibility UI元素进入/退出时的过渡动画
+        AnimatedContent 布局内容变化时的动画
+        Modifier.animateContentSize 布局大小变化时的动画
+        Crossfade两个布局切换时的淡入/淡出动画
+ 低级别: animate * AsState 单个值动画
+        Animatable 可动画的数值容器
+        updateTransition  组合动画
+        rememberInfiniteTransition 组合无限执行动画
+        TargetBasedAnimation 自定义执行时间的低级别动画
+
+AnimationSpec:
+ TweenSpec 补间动画
+ SpringSpec 基于物理效果的动画  https://developer.android.com/training/animation/overview#physics-based
+ SnapSpec 即时生效的动画
+
+

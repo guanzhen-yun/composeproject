@@ -1,0 +1,30 @@
+1.常用修饰符
+size
+background  只可设置颜色背景
+fillMaxSize 填充父空间 fillMaxWidth fillMaxHeight
+border padding
+offset104116116112115584747111101019910810599107461081011101111181114609911110946099110
+
+
+作用域限定Modifier修饰符  带有Receiver的代码块  @LayoutScopeMarker  matchParentSize(自适应填充)  weight(按照比例填充)
+
+Modifier.Element  LayoutModifier  SizeModifier
+
+LayoutModifier 自定义测量与布局过程
+OnGloballyPositionedModifier 当组件尺寸与布局位置确定时，获取组件信息
+RemeasurementModifier 使组件强制重新测量
+onRemeasuredModifier 在重新测量后，获取组件最新尺寸
+DrawModifier 自定义组件绘制
+PointerInputModifier 自定义手势事件监听和处理
+NestedScrollModifier 用来处理嵌套组件滑动场景，解决手势冲突
+FocusModifier 使组件变为可聚焦的
+FocusRequesterModifier 能够使组件动态获取焦点
+FocusEventModifier 用来观察组件获取焦点事件
+SemanticsModifier 为组件增加文本语意，常用于自动化测试与无障碍模式等场景
+ParentDataModifier 可以获取父组件相关信息
+ComposedModifier 被装箱的Modifier
+
+then    foldIn  foldOut
+
+
+

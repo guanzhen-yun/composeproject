@@ -1,0 +1,19 @@
+Navigation
+
+NavDestination
+Navigation Graph
+NavHost
+NavController
+
+导航DeepLinks
+
+Navigation对ViewModel的支持
+
+
+在Compose中使用Hilt   Dagger Hilt
+   开箱即用 简化了对Dagger的使用，通过注解极大降低了模板代码
+   Android友好 为Android常用组件提供了专属注解
+   兼容Jetpack viewModel WorkManger Navigation
+   简单高效 生成的Dagger组件是单态组件 生成代码更少 编译性能更好
+
+

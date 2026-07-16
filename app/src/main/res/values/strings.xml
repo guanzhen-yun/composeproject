@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">HelloWorldCompose</string>
+    <string name="description">description</string>
+    <string name="hello_world">Hello World</string>
+    <string name="home">home</string>
+    <string name="cart">cart</string>
+    <string name="profile">profile</string>
+    <string name="favorite">favorite</string>
+    <string name="button_up">▲</string>
+    <string name="button_left">◀</string>
+    <string name="button_down">▼</string>
+    <string name="button_right">▶</string>
+    <string name="body_label">TETRIS</string>
+    <string name="button_sounds">SOUNDS</string>
+    <string name="button_pause">PAUSE/RESUME</string>
+    <string name="button_reset">START/RESET</string>
+    <string name="button_rotate">ROTATE</string>
+
+    <string name="emoji_selector_desc">Emoji selector</string>
+    <string name="emoji_selector_bt_desc">Show Emoji selector</string>
+    <string name="attach_photo_desc">Attach Photo</string>
+    <string name="not_available">Functionality currently not available</string>
+    <string name="not_available_subtitle">Grab a beverage and check back later!</string>
+    <string name="textfield_hint">开始聊吧</string>
+    <string name="emojis_label">表情</string>
+    <string name="stickers_label">贴纸</string>
+    <string name="now">8:30 PM</string>
+
+    <string name="message">消息</string>
+    <string name="contract">通讯录</string>
+    <string name="explore">发现</string>
+</resources>

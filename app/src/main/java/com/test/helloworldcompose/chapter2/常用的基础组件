@@ -1,0 +1,39 @@
+1.组件
+   1.1 Text文本 Text TextField
+   1.2 图片组件  Icon (Outlined 勾勒轮廓，无填充色) (Filled 使用纯色填充) (Rounded 纯色填充，同时端点均为圆角) (Sharp 纯色填充，同时端点均为尖角) (Two tone 边框色与填充色使用双色)
+   https://fonts.google.com/icons
+       Image
+   1.3 按钮 Button interactionSource collectIsPressedAsState 判断是否按下 collectIsFocusedAsState 判断是否获取焦点 collectIsDraggedAsState 判断是否拖动
+           IconButton FloatingActionButtonView   ExtendedFloatingActionButtonView
+   1.4 选择器 CheckBox TriStateCheckbox
+   1.5 Switch单选开关
+   1.6 Slider 滑竿组件
+2.对话框
+   Dialog
+   AlertDialog
+   进度条 CircularProgressIndicator LinearProgressIndicator
+
+3.常用的布局组件
+   线性布局 Column 和 Row   space-evenly 平均对齐，不靠着容器壁，剩余空间平分     space-around 分散对齐，不靠着容器壁，剩余空间在每个项目二侧平均分配
+   帧布局 Box Surface
+   Spacer留白
+   ConstraintLayout约束布局
+      wrapContent实际尺寸为根据内容自适应尺寸
+      matchParent 实际尺寸为铺满整父组件的尺寸
+      fillToConstraint 实际尺寸为根据约束信息拉伸后的尺寸
+      preferredWrapContent 剩余空间大于根据内容自适应尺寸时为自适应尺寸，否则为剩余空间尺寸
+      ratio(String) 根据字符串计算实际尺寸所占比率，例如"1:2"
+      percent(Float) 根据浮点数计算实际尺寸所占比率
+      value(Dp) 将尺寸设置为固定值
+      preferredValue(Dp) 如果剩余空间大于固定值为固定值，否则为剩余空间尺寸
+    Barrier分界线
+    Guideline引导线
+    Chain链接约束 Chain Style: Spread每个元素平分整个parent  SpreadInside 链条首位紧贴边界，剩下元素平分parent  Packed 链条中所有元素聚集在中间
+   Scaffold脚手架
+4.列表  verticalScroll 使列表可以滑动
+       LazyComposables: LazyColumn LazyRow 只会在看到的列表部分进行重组和布局
+       LazyListScope作用域
+       内容填充
+
+
+

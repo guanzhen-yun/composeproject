@@ -1,0 +1,31 @@
+1.Clickable点击  单击
+2.CombinedClickable复合点击  长按   双击   单击
+3.Draggable 拖动
+4.Swipeable滑动
+5.Transformable多点触控
+6.Scrollable滑动  horizontalScroll  verticalScroll  scrollable
+7.NestedScroll 嵌套滑动  onPreScroll onPostScroll onPreFling onPostFling
+
+
+定制手势处理
+1.PointerInput: detectTapGestures detectDragGestures  detectTransformGestures
+  forEachGesture awaitAllPointersUp()
+2.手势事件方法作用域awaitPointerEventScope
+  awaitPointerEvent
+  事件分发与事件消费  Initial阶段 自上而下的分发手势事件     Main阶段 自下而上的分发手势事件    Final阶段 自上而下的分发手势事件
+
+  awaitFirstDown 等待第一根手指ACTION_DOWN事件时恢复执行，并将手指按下事件返回。
+  drag
+  awaitDragOrCancellation
+  awaitTouchSlopOrCancellation
+
+
+手势结合动画
+
+
+
+
+
+
+
+

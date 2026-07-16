@@ -1,0 +1,14 @@
+https://github.com/google/accompanist/releases
+SystemUiController 修改系统UI栏的颜色
+Pager 实现分页功能 HorizontalPager  VerticalPager
+SwipeRefresh 滑动下拉刷新
+Flow Layouts 自动换行/列
+Insets 获取系统组件信息来改进我们的页面展示
+https://google.github.io/accompanist/insets/#migration-table
+
+Lottie 跨平台动画工具库   Bodymovin插件导出JSON   RawRes  Url   File  Asset  JsonString
+
+Coil 更快，更轻量，更简单，更先进
+     AsyncImage
+     SubcomposeAsyncImage
+     AsyncImagePainter

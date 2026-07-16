@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/home_dest">
+
+    <fragment
+        android:id="@+id/home_dest"
+        android:name="com.test.helloworldcompose.chapter8.fragment.HomeFragment">
+
+        <action
+            android:id="@+id/next_action"
+            app:destination="@+id/flow_step_one_dest"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/flow_step_one_dest"
+        android:name="com.test.helloworldcompose.chapter8.fragment.FlowStep1Fragment">
+
+        <action
+            android:id="@+id/next_action"
+            app:destination="@+id/flow_step_two_dest"/>
+
+        <action
+            android:id="@+id/up_action"
+            app:popUpTo="@id/home_dest"/>
+
+        <argument android:name="age" android:defaultValue="0" app:argType="integer"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/flow_step_two_dest"
+        android:name="com.test.helloworldcompose.chapter8.fragment.FlowStep2Fragment">
+
+        <action
+            android:id="@+id/up_action"
+            app:popUpTo="@id/flow_step_one_dest"/>
+    </fragment>
+
+</navigation>
